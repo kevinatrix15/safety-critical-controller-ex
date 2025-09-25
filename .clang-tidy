@@ -1,0 +1,12 @@
+Checks: >
+  -*,
+  readability-*,
+  performance-*,
+  bugprone-*,
+  cppcoreguidelines-*,
+  cert-*,
+  portability-*,
+  modernize-use-override
+
+WarningsAsErrors: '*'
+HeaderFilterRegex: '.*'
